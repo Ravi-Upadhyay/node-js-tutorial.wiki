@@ -13,6 +13,6 @@ This self-learning course is constructed in such a way that you can go to previo
 git checkout <commit-id>/<tag-name>
 ```
 
-| **Chapter** | **Description** | **Tag Name** |
-|:------------|:----------------|:--------------|
-|**Chapter 1**|Modules in NodeJS|chapter-1      |
+| **Chapter**      | **Description**                                                         | **Tag Name**  |
+|:-----------------|:------------------------------------------------------------------------|:--------------|
+|**Chapter 1**     |Modules in NodeJS                                                        |chapter-1      |
