@@ -4,12 +4,14 @@
 - Readline Module
 - FileSystem Module
 - Zlib Compression/Decompression Module
+- HttpServer Module
 ___
 
 ## Work Notes
 
 - **Modules:**
     - ES6 modules, imports and exports are not supported in node yet.
+
 - **Events:**
     - Node has `event` module built in that can be imported by `require('event')`. Which will you give a class that can be used to create objects
     - `on()` and `emit()` methods of that class can be used after creating object.
@@ -36,5 +38,9 @@ ___
         - read chunk/stream `fs.createReadStream('fileName', 'encoding')` gives you `readStream` which by default emits `data` event. One can access data stream by listening to this event. 
     - To open write stream one can have `writeStream` by using `fs.createWriteStream('fileName')`. Which gives access to the `write()` method.
     - Reading big files is possible if we read them in streams/chunks `readFile()` might be not able to read due to `buffer size` limitation.
+
 - **Compression and Decompression:**
     - Node has `zlib` module built in. It can be used to either compress or decompress. `zlib` uses `createGzip()` method to provide interface that can be used with `pipe()`. Similarily `createGunzip()` method is used to provide interface that can used to decompress.
+
+- **HttpServer Module:**
+    - Node has `http` module built in. It can be used to create http server using `createServer(callback)`  method. 
