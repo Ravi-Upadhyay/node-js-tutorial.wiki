@@ -26,3 +26,4 @@ git checkout <commit-id>/<tag-name>
 |**Chapter 7-1**   |Zlib Module, Compress                                                    |chapter-7-1    |
 |**Chapter 7-2**   |Zlib Module, Decompress                                                  |chapter-7-2    |
 |**Chapter 8-1**   |Http Module, Create a Start Server, Bare Minimum                         |chapter-8-1    |
+|**Chapter 8-2**   |Http Module, Routing & Serve Static Files                                |chapter-8-2    |

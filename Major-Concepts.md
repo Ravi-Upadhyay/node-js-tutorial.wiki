@@ -43,4 +43,8 @@ ___
     - Node has `zlib` module built in. It can be used to either compress or decompress. `zlib` uses `createGzip()` method to provide interface that can be used with `pipe()`. Similarily `createGunzip()` method is used to provide interface that can used to decompress.
 
 - **HttpServer Module:**
-    - Node has `http` module built in. It can be used to create http server using `createServer(callback)`  method. 
+    - Node has `http` module built in. It can be used to create http server using `createServer(callback)`  method.
+    - `callback` of `createServer()` has access to the `request` and `response`.
+    - `request` can be used to get the information which client has sent to the server.
+    - `response` is inherited of `writeStream` so can be used to send response accodingly. `response.writeHeader()` is again important to set Header of the response.
+    - `response.end()` is must in end to send to response to the client. 
