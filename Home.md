@@ -16,3 +16,12 @@ git checkout <commit-id>/<tag-name>
 | **Chapter**      | **Description**                                                         | **Tag Name**  |
 |:-----------------|:------------------------------------------------------------------------|:--------------|
 |**Chapter 1**     |Modules in NodeJS                                                        |chapter-1      |
+|**Chapter 2**     |Event Module & Event Emitter Class                                       |chapter-2      |
+|**Chapter 3**     |Readline Module, Interface to user on command line                       |chapter-3      |
+|**Chapter 4-1**   |FileSystem Module, Write & Read File                                     |chapter-4-1    |
+|**Chapter 4-2**   |FileSystem Module, Rename, Append & Delete File                          |chapter-4-2    |
+|**Chapter 5**     |FileSystem Module, Directories                                           |chapter-5      |
+|**Chapter 6-1**   |FileSystem Module, Read & Write to files, streams                        |chapter-6-1    |
+|**Chapter 6-2**   |FileSystem Module, Using pipe method                                     |chapter-6-2    |
+|**Chapter 7-1**   |Zlib Module, Compress                                                    |chapter-7-1    |
+|**Chapter 7-2**   |Zlib Module, Decompress                                                  |chapter-7-2    |
