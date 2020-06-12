@@ -4,7 +4,7 @@
 
 - NPM
 - Semantic Versioning/SemVer
-
+- Troubleshooting
 ___
 
 ## Work Notes
@@ -19,3 +19,8 @@ ___
   - `1.0.0` is version number can be seen as `major.minor.patch`.
   - `^ symbol` used to ensure `minor` and `patch` release will be considered.
   - `~ symbol` used to ensure only `patch` release will be considered.
+
+- **Troubleshooting:**
+  
+  - Dedupe (Reduce Duplication): 
+  - Prune (Removing unnecessary packages): 
